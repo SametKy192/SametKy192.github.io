@@ -66,8 +66,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Translations for Typing text
     const typeDict = {
-        tr: ["Software Engineer", "Full-Stack Developer", "Yazılım Mühendisi"],
-        en: ["Software Engineer", "Full-Stack Developer", "Bug Hunter"]
+        tr: ["Yazılım Mühendisi", "Siber Güvenlik Uzmanı", "Full-Stack Developer"],
+        en: ["Software Engineer", "Cybersecurity Specialist", "Full-Stack Developer"]
     };
 
     let currentLang = localStorage.getItem('lang') || 'tr';
